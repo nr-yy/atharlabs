@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Athar Labs</title>
 <meta name="description" content="Athar Labs is a small independent studio making calm apps for focus and study. Home of Nayla, the study tracker that tells you what to revise next.">
-<link rel="icon" href="nayla/img/icon-180.png">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,650&family=Figtree:wght@400;500;600&family=Reem+Kufi:wght@500&display=swap">
@@ -66,7 +68,8 @@
 
   /* ---------- header ---------- */
   header { padding: 1.5rem 0; }
-  .brand { display: inline-flex; align-items: baseline; gap: .6rem; text-decoration: none; color: var(--ink); }
+  .brand { display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--ink); }
+  .brand svg { width: 1.9rem; height: 1.9rem; color: var(--accent); flex: none; margin-right: -.1rem; }
   .brand b { font: 650 1.15rem/1 "Bricolage Grotesque", "Figtree", sans-serif; letter-spacing: -.01em; }
   .brand span { font: 500 1.05rem/1 "Reem Kufi", "Geeza Pro", "Noto Kufi Arabic", sans-serif; color: var(--muted); }
 
@@ -156,7 +159,7 @@
 </head>
 <body>
   <header class="wrap">
-    <a class="brand" href="./" aria-label="Athar Labs home"><b>Athar Labs</b><span lang="ar">أثر</span></a>
+    <a class="brand" href="./" aria-label="Athar Labs home"><svg viewBox="20 20 60 60" aria-hidden="true"><g fill="currentColor"><circle cx="35" cy="63" r="10.5" opacity=".38"/><circle cx="65" cy="63" r="10.5" opacity=".68"/><circle cx="50" cy="35" r="10.5"/></g></svg><b>Athar Labs</b><span lang="ar">أثر</span></a>
   </header>
 
   <main>
